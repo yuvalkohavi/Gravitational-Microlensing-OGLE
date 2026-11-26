@@ -14,7 +14,6 @@ We analyze two gravitational microlensing events using OGLE-IV photometric data.
 | `requirements.txt` | Python dependencies | pip | Required libraries |
 | `data_sources.txt` | Original data links | OGLE-IV EWS | Data sources |
 | `README.md` | Repository overview | — | Running instructions |
-| `.gitignore` | Python ignore rules | — | Excludes local cache and environment files |
 | `figures/lightcurve_1331.png`, `figures/lightcurve_1305.png` | Light curves and residuals | Photometry and fitted models | Figure 1 |
 | `figures/corner_1331.pdf`, `figures/corner_1305.pdf` | Joint parameter distributions | Bootstrap samples | Figures 2 and 3, respectively |
 | `figures/blending.pdf` | Blending comparison for 1305 | Both fitted models | Figure 4 |
