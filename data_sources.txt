@@ -1,0 +1,4 @@
+OGLE-IV Early Warning System (EWS) photometry
+
+OGLE-2019-BLG-1331: https://www.astrouw.edu.pl/ogle/ogle4/ews/2019/blg-1331/phot.dat
+OGLE-2019-BLG-1305: https://www.astrouw.edu.pl/ogle/ogle4/ews/2019/blg-1305/phot.dat
